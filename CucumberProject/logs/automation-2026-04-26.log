@@ -1,0 +1,44 @@
+16:37:02.965 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:37:03.005 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:37:03.008 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:37:03.817 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+16:37:18.991 [main] INFO  stepsDefinitions.LoginSteps - Go to My Account Click on Login
+16:37:20.638 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:37:20.686 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:37:20.688 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:37:20.804 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+16:37:38.926 [main] INFO  stepsDefinitions.LoginSteps - Go to My Account Click on Login
+16:37:39.938 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:37:39.940 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:37:39.951 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:37:39.992 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+16:37:57.918 [main] INFO  stepsDefinitions.LoginSteps - Go to My Account Click on Login
+16:37:58.857 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:37:58.864 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:37:58.867 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:37:58.905 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+16:38:15.567 [main] INFO  stepsDefinitions.LoginSteps - Go to My Account Click on Login
+16:38:16.412 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+16:38:16.415 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+16:38:16.419 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+16:38:16.471 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+18:05:15.061 [main] INFO  stepsDefinitions.LoginSteps - Navigates to register page
+18:05:17.143 [main] INFO  stepsDefinitions.LoginSteps - user enter tha all the fields in registration page
+18:05:19.177 [main] INFO  stepsDefinitions.LoginSteps - clicks on privacy policy 
+18:05:19.449 [main] INFO  stepsDefinitions.LoginSteps - clicks on continue button
+18:05:21.457 [main] INFO  stepsDefinitions.LoginSteps - verify success message
+18:49:49.730 [main] INFO  stepsDefinitions.LoginSteps - Navigates to register page
+18:49:51.252 [main] INFO  stepsDefinitions.LoginSteps - user enter tha all the fields in registration page
+18:49:55.899 [main] INFO  stepsDefinitions.LoginSteps - clicks on privacy policy 
+18:49:56.160 [main] INFO  stepsDefinitions.LoginSteps - clicks on continue button
+18:49:57.948 [main] INFO  stepsDefinitions.LoginSteps - verify success message
+18:50:04.584 [main] INFO  stepsDefinitions.LoginSteps - Go to My Account Click on Login
+18:50:05.832 [main] INFO  stepsDefinitions.LoginSteps - Entering email and password...
+18:50:11.327 [main] INFO  stepsDefinitions.LoginSteps - clicked on login button...
+18:51:53.069 [main] INFO  stepsDefinitions.LoginSteps - Go to My Account Click on Login
+18:51:54.757 [main] INFO  stepsDefinitions.LoginSteps - Entering email and password...
+18:51:57.353 [main] INFO  stepsDefinitions.LoginSteps - clicked on login button...
+18:53:12.282 [main] INFO  stepsDefinitions.LoginSteps - Navigates to register page
+18:53:14.664 [main] INFO  stepsDefinitions.LoginSteps - user enter tha all the fields in registration page
+18:53:16.334 [main] INFO  stepsDefinitions.LoginSteps - clicks on privacy policy 
+18:53:16.614 [main] INFO  stepsDefinitions.LoginSteps - clicks on continue button
